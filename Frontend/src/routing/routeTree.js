@@ -12,4 +12,4 @@ export const routeTree = rootRoute.addChildren([
   authRoute,
   homepageRoute,
   dashboardRoute
-]);
+]); 
